@@ -1901,3 +1901,6 @@ API | Description | Auth | HTTPS | CORS |
 - HTTPS: Yes
 - CORS: Yes
 - Link: https://theoxicew-obedience-text-api.hf.space
+
+## Free AI Text API
+https://theoxicew-obedience-text-api.hf.space – free summarization, sentiment, keywords, translation, cleaning.
